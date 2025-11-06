@@ -1,0 +1,6 @@
+fastapi>=0.111
+uvicorn[standard]
+aiosqlite
+pydantic>=2
+pytest
+httpx

@@ -1,0 +1,7 @@
+fastapi>=0.111
+uvicorn[standard]
+aiopg
+psycopg2-binary
+pydantic>=2
+pytest
+httpx
